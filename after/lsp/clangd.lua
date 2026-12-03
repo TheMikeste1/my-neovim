@@ -10,7 +10,7 @@ return {
     "--pch-storage=memory",
     "--malloc-trim",
     "--header-insertion=iwyu",
-    "--function-arg-placeholders",
+    "--function-arg-placeholders=1",
     ("-j=%d"):format(math.min(8, math.max(2, math.floor(nproc / 2)))),
   },
 }
