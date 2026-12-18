@@ -27,6 +27,9 @@ vim.diagnostic.config({
     },
   },
   severity_sort = true,
+  float = {
+    source = true,
+  },
 })
 
 vim.api.nvim_set_hl(0, "SpellBad", { underline = true })
